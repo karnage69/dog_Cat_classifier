@@ -103,9 +103,9 @@ transform = transforms.Compose([
 # CHANGE THESE TO YOUR REAL CLASS NAMES
 classes = [
 
-    "class_1",
+    "CAT",
 
-    "class_2"
+    "DOG"
 
 ]
 
